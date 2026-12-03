@@ -12,12 +12,14 @@ async function startServer() {
   try {
     await sequelize.authenticate();
 
-    console.log("Aiven MySQL connected successfully!");
+    console.log("Tidb Cloud MySQL connected successfully!");
 
-    await sequelize.sync({
-      alter: true,
-    });
+    // await sequelize.sync({
+    //   alter: true,
+    // });
 
+    //In Production
+    await sequelize.sync();
     console.log("Database tables synchronized!");
 
     app.listen(PORT, () => {
