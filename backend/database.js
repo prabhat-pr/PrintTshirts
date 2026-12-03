@@ -7,7 +7,7 @@ import { fileURLToPath } from "url";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const caPath = path.join(__dirname, "certs", "ca.pem");
+const caPath = path.join(__dirname, "certs", "isrgrootx1.pem");
 
 const sequelize = new Sequelize(
   process.env.DB_NAME,
